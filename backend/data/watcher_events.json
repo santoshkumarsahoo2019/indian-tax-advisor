@@ -1,0 +1,34 @@
+[
+  {
+    "sourceName": "Income Tax India (Laws & Circulars)",
+    "url": "https://www.incometaxindia.gov.in",
+    "checkedAt": "2026-12-21T11:07:41.739Z",
+    "status": "FIRST_SNAPSHOT",
+    "sha256": "41047a20675b6a914835f642d7dde170561a11568f8f3b42d2414866334c2dc7",
+    "note": "Initial baseline snapshot saved."
+  },
+  {
+    "sourceName": "Income Tax e-Filing (ITR Schemas)",
+    "url": "https://www.incometax.gov.in",
+    "checkedAt": "2026-12-21T11:07:41.739Z",
+    "status": "FIRST_SNAPSHOT",
+    "sha256": "8f60aa75a8b9d5e140192595041753d0f8d03740b6d757c8c433304edf216d6d",
+    "note": "Initial baseline snapshot saved."
+  },
+  {
+    "sourceName": "Union Budget (Finance Bill / Act)",
+    "url": "https://www.indiabudget.gov.in",
+    "checkedAt": "2026-12-21T11:07:41.739Z",
+    "status": "FIRST_SNAPSHOT",
+    "sha256": "60ba22c33a7ffd4dc15caa3b611497cc54b17cde81377150392d0718e7f3c095",
+    "note": "Initial baseline snapshot saved."
+  },
+  {
+    "sourceName": "ECI (Registered Political Parties Sec 29A)",
+    "url": "https://www.eci.gov.in",
+    "checkedAt": "2026-12-21T11:07:41.739Z",
+    "status": "FIRST_SNAPSHOT",
+    "sha256": "4ee976a1de3012de0a356bb5953c342ff5c28f665ea317207b52504e6219a381",
+    "note": "Initial baseline snapshot saved."
+  }
+]

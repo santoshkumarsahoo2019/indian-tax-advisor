@@ -1,0 +1,132 @@
+import type { TaxpayerProfile } from '../types';
+
+export const EMPTY_PROFILE: TaxpayerProfile = {
+  taxYearKey: 'TY_2026_27',
+  profileName: 'My Tax Plan',
+  residency: 'ROR',
+  ageBand: 'BELOW_60',
+  employerType: 'PRIVATE',
+  isMetroCity: true,
+  isHuf: false,
+  isCompanyDirector: false,
+  holdsUnlistedShares: false,
+  hasForeignAssetsOrIncome: false,
+  isBelatedReturn: false,
+  previouslyOptedOutOfOldAsBusiness: false,
+  isSpeciallyAbledTransportEligible: false,
+  isAgniveer: false,
+  salary: {
+    basicAndDa: 0,
+    hraReceived: 0,
+    specialAllowancesAndBonus: 0,
+    ltaReceived: 0,
+    ltaEligibleSpent: 0,
+    otherExemptAllowances: 0,
+    officialPerksAndReimbursements: 0,
+    taxablePerquisites: 0,
+    employerEpfContribution: 0,
+    employerNpsContribution: 0,
+    employerSuperannuationContribution: 0,
+    employeeEpfContribution: 0,
+    professionalTax: 0,
+    rentPaidAnnual: 0,
+    familyPensionReceived: 0,
+    agniveerContribution: 0,
+    salaryArrearsRelief89: 0
+  },
+  household: {
+    livesWithParentsInTheirProperty: false,
+    parentAgeBand: 'SENIOR_60_79',
+    parentOtherTaxableIncome: 0,
+    parentPropertyJointlyOwnedByBoth: false,
+    hasRentalAgreement: false,
+    monthlyBankTransferTrail: false,
+    parentDeclaresRentInItr: false,
+    hasParentPan: false
+  },
+  houseProperty: {
+    selfOccupiedCount: 0,
+    selfOccupiedHomeLoanInterest: 0,
+    isRepairLoanOnly: false,
+    letOutGrossRent: 0,
+    letOutMunicipalTaxes: 0,
+    letOutHomeLoanInterest: 0,
+    preConstructionInterestInstallment: 0,
+    arrearsRentReceived: 0,
+    broughtForwardHpLoss: 0
+  },
+  capitalGains: {
+    stcg111a: 0,
+    ltcg112a: 0,
+    propertyLtcgWithoutIndex: 0,
+    propertyLtcgWithIndex: 0,
+    propertyAcquiredBeforeJul23_2024: false,
+    otherLtcg: 0,
+    slabCapitalGains: 0,
+    exemption54Or54FOr54EC: 0,
+    broughtForwardStcl: 0,
+    broughtForwardLtcl: 0
+  },
+  business: {
+    hasBusinessOrFreelance: false,
+    usePresumptive44ADA: false,
+    grossReceipts44ADA: 0,
+    actualBusinessProfit: 0,
+    usePresumptive44AD: false,
+    grossTurnover44ADDigital: 0,
+    grossTurnover44ADCash: 0,
+    intradaySpeculativeProfit: 0,
+    fnoNonSpeculativeProfit: 0,
+    sec80JjaaDeduction: 0,
+    broughtForwardBusinessLoss: 0,
+    gstRegistered: false
+  },
+  otherSources: {
+    savingsInterest: 0,
+    fdRdBondInterest: 0,
+    dividendIncome: 0,
+    dividendInterestExpense: 0,
+    taxableNonRelativeGifts: 0,
+    netAgriculturalIncome: 0,
+    vdaCryptoGain: 0,
+    vdaCryptoLoss: 0,
+    lotteryOrOnlineGaming: 0
+  },
+  deductions: {
+    sec80C: 0,
+    sec80CCD1B: 0,
+    sec80DSelfAndFamily: 0,
+    sec80DParents: 0,
+    parentsAreSeniorCitizen: true,
+    sec80DPreventiveCheckup: 0,
+    sec80DD: 0,
+    sec80DDSevere: false,
+    sec80DDB: 0,
+    sec80DDBSeniorPatient: false,
+    sec80U: 0,
+    sec80USevere: false,
+    sec80E: 0,
+    sec80EEB: 0,
+    sec80GEligibleAmount: 0,
+    sec80GPaymentMode: 'NON_CASH',
+    sec80GGPaidRentNoHra: 0,
+    sec80GGA: 0,
+    sec80GGAPaymentMode: 'NON_CASH',
+    sec80GGC: 0,
+    sec80GGCPaymentMode: 'NON_CASH',
+    sec80GGCPartyRegistered29A: false,
+    sec80GGCHasValidReceiptAndBankTrail: false
+  },
+  taxesPaid: {
+    tds: 0,
+    tcs: 0,
+    advanceTax: 0,
+    selfAssessmentTax: 0
+  },
+  preferences: {
+    spareInvestableCash: 100000,
+    includeHighScrutinyStrategies: true
+  }
+};
+
+export const DEFAULT_PROFILE = EMPTY_PROFILE;

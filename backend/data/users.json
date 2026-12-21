@@ -1,0 +1,18 @@
+[
+  {
+    "id": "local_b382fd0b2d1f",
+    "email": "santosh@local.advisor",
+    "name": "Santosh",
+    "provider": "LOCAL",
+    "createdAt": "2026-12-21T15:38:30.826Z",
+    "lastLoginAt": "2026-12-21T15:38:30.826Z"
+  },
+  {
+    "id": "local_4ba37d00988e",
+    "email": "santosh.kumar.sahoo@local.advisor",
+    "name": "Santosh Kumar Sahoo",
+    "provider": "LOCAL",
+    "createdAt": "2026-12-21T11:21:11.874Z",
+    "lastLoginAt": "2026-12-21T11:21:11.874Z"
+  }
+]

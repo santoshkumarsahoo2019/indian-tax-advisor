@@ -1,0 +1,156 @@
+version: "2025.1.0"
+tax_year: "FY 2025-26"
+assessment_year_label: "FY 2025-26 / AY 2026-27"
+act_primary: "IT_ACT_1961"
+act_display: "Income-tax Act, 1961 (amended by Finance Act, 2025)"
+status: "ENACTED"
+effective_from: "2025-04-01"
+effective_to: "2026-03-31"
+last_verified: "2026-12-21"
+sources:
+  - name: "Income Tax Department — Income-tax Act, 1961"
+    url: "https://www.incometaxindia.gov.in"
+  - name: "Union Budget 2025-26"
+    url: "https://www.indiabudget.gov.in"
+
+cess_rate: "0.04"
+employer_aggregate_exempt_cap: "750000"
+epf_employee_taxable_interest_threshold: "250000"
+epf_employee_no_employer_threshold: "500000"
+self_occupied_max_count: 2
+sop_home_loan_interest_cap: "200000"
+sop_repair_interest_cap: "30000"
+hp_loss_interhead_cap_old: "200000"
+dividend_interest_expense_cap_rate: "0.20"
+gift_non_relative_threshold: "50000"
+schedule_al_income_threshold: "5000000"
+hra_landlord_pan_threshold: "100000"
+donation_80g_cash_cap: "2000"
+minor_child_clubbing_exemption: "1500"
+amt_threshold_old: "2000000"
+amt_rate_old: "0.185"
+gst_services_threshold: "2000000"
+
+new_regime:
+  label: "Default New Tax Regime (Sec 115BAC)"
+  standard_deduction: "75000"
+  family_pension_cap: "25000"
+  family_pension_rate: "0.3333333333"
+  employer_nps_max_rate: "0.14"
+  rebate_threshold: "1200000"
+  rebate_max_amount: "60000"
+  rebate_marginal_relief: true
+  rebate_excludes_special_rates: true
+  max_surcharge_rate: "0.25"
+  special_rate_max_surcharge: "0.15"
+  slabs:
+    - { min: "0", max: "400000", rate: "0.00" }
+    - { min: "400000", max: "800000", rate: "0.05" }
+    - { min: "800000", max: "1200000", rate: "0.10" }
+    - { min: "1200000", max: "1600000", rate: "0.15" }
+    - { min: "1600000", max: "2000000", rate: "0.20" }
+    - { min: "2000000", max: "2400000", rate: "0.25" }
+    - { min: "2400000", max: null, rate: "0.30" }
+
+old_regime:
+  label: "Old Tax Regime (Opt-In)"
+  standard_deduction: "50000"
+  family_pension_cap: "15000"
+  family_pension_rate: "0.3333333333"
+  employer_nps_max_rate_private: "0.10"
+  employer_nps_max_rate_govt: "0.14"
+  rebate_threshold: "500000"
+  rebate_max_amount: "12500"
+  rebate_marginal_relief: false
+  rebate_excludes_special_rates: true
+  max_surcharge_rate: "0.37"
+  special_rate_max_surcharge: "0.15"
+  slabs_below_60:
+    - { min: "0", max: "250000", rate: "0.00" }
+    - { min: "250000", max: "500000", rate: "0.05" }
+    - { min: "500000", max: "1000000", rate: "0.20" }
+    - { min: "1000000", max: null, rate: "0.30" }
+  slabs_senior_60_79:
+    - { min: "0", max: "300000", rate: "0.00" }
+    - { min: "300000", max: "500000", rate: "0.05" }
+    - { min: "500000", max: "1000000", rate: "0.20" }
+    - { min: "1000000", max: null, rate: "0.30" }
+  slabs_super_senior_80_plus:
+    - { min: "0", max: "500000", rate: "0.00" }
+    - { min: "500000", max: "1000000", rate: "0.20" }
+    - { min: "1000000", max: null, rate: "0.30" }
+
+surcharge_tiers:
+  - { min: "0", max: "5000000", rate: "0.00" }
+  - { min: "5000000", max: "10000000", rate: "0.10" }
+  - { min: "10000000", max: "20000000", rate: "0.15" }
+  - { min: "20000000", max: "50000000", rate: "0.25" }
+  - { min: "50000000", max: null, rate: "0.37" }
+
+special_rates:
+  stcg_111a_rate: "0.20"
+  ltcg_112a_rate: "0.125"
+  ltcg_112a_exemption: "125000"
+  ltcg_other_rate: "0.125"
+  property_ltcg_indexed_rate: "0.20"
+  vda_crypto_rate: "0.30"
+  lottery_gaming_rate: "0.30"
+
+presumptive:
+  sec_44ada_rate: "0.50"
+  sec_44ada_limit_cash: "5000000"
+  sec_44ada_limit_digital: "7500000"
+  sec_44ad_rate_digital: "0.06"
+  sec_44ad_rate_cash: "0.08"
+  sec_44ad_limit_cash: "20000000"
+  sec_44ad_limit_digital: "30000000"
+
+caps:
+  sec_80c: "150000"
+  sec_80ccd_1b: "50000"
+  sec_80d_self_below_60: "25000"
+  sec_80d_self_senior: "50000"
+  sec_80d_parents_below_60: "25000"
+  sec_80d_parents_senior: "50000"
+  sec_80d_preventive: "5000"
+  sec_80dd_normal: "75000"
+  sec_80dd_severe: "125000"
+  sec_80ddb_below_60: "40000"
+  sec_80ddb_senior: "100000"
+  sec_80u_normal: "75000"
+  sec_80u_severe: "125000"
+  sec_80eeb: "150000"
+  sec_80gg_monthly: "5000"
+  sec_80gg_income_rate: "0.25"
+  sec_80tta: "10000"
+  sec_80ttb: "50000"
+  sec_54ec_bonds: "5000000"
+
+citations:
+  hra: { act_2025: "Schedule III (Row 11)", act_1961: "Section 10(13A)" }
+  sec_80c: { act_2025: "Section 123", act_1961: "Section 80C / 80CCC / 80CCD(1)" }
+  sec_80ccd_1b: { act_2025: "Section 124", act_1961: "Section 80CCD(1B)" }
+  sec_80ccd_2: { act_2025: "Section 124", act_1961: "Section 80CCD(2)" }
+  sec_80cch: { act_2025: "Agniveer Provision", act_1961: "Section 80CCH" }
+  sec_80d: { act_2025: "Section 126", act_1961: "Section 80D" }
+  sec_80dd: { act_2025: "Section 127", act_1961: "Section 80DD" }
+  sec_80ddb: { act_2025: "Section 128", act_1961: "Section 80DDB" }
+  sec_80e: { act_2025: "Section 129", act_1961: "Section 80E" }
+  sec_80eeb: { act_2025: "EV Loan Transitional", act_1961: "Section 80EEB" }
+  sec_80g: { act_2025: "Section 133", act_1961: "Section 80G" }
+  sec_80gg: { act_2025: "Section 134", act_1961: "Section 80GG" }
+  sec_80gga: { act_2025: "Section 135", act_1961: "Section 80GGA" }
+  sec_80ggc: { act_2025: "Section 137", act_1961: "Section 80GGC" }
+  sec_80tta: { act_2025: "Savings Interest Deduction", act_1961: "Section 80TTA" }
+  sec_80ttb: { act_2025: "Senior Interest Deduction", act_1961: "Section 80TTB" }
+  sec_80u: { act_2025: "Self Disability Deduction", act_1961: "Section 80U" }
+  hp_sop: { act_2025: "Section 21(6)", act_1961: "Section 23(2)" }
+  hp_interest: { act_2025: "Section 22", act_1961: "Section 24(b)" }
+  rebate_87a: { act_2025: "Section 156", act_1961: "Section 87A" }
+  cg_111a: { act_2025: "Section 196", act_1961: "Section 111A" }
+  cg_112a: { act_2025: "Section 198", act_1961: "Section 112A" }
+  vda: { act_2025: "VDA Special Rate Provision", act_1961: "Section 115BBH" }
+  lottery: { act_2025: "Winnings Special Rate Provision", act_1961: "Section 115BB / 115BBJ" }
+  presumptive_44ada: { act_2025: "Section 58", act_1961: "Section 44ADA" }
+  presumptive_44ad: { act_2025: "Section 58", act_1961: "Section 44AD" }
+  family_pension: { act_2025: "Section 93", act_1961: "Section 57(iia)" }

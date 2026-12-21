@@ -1,0 +1,32 @@
+{
+  "name": "@india-tax-advisor/backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "vitest run",
+    "watch:rules": "tsx src/watcher/runWatcher.ts"
+  },
+  "dependencies": {
+    "@types/multer": "^2.3.0",
+    "cors": "^2.8.5",
+    "decimal.js": "^10.5.0",
+    "express": "^5.1.0",
+    "js-yaml": "^4.1.0",
+    "multer": "^2.5.0",
+    "pdf-parse": "^2.4.5",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}
